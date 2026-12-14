@@ -117,3 +117,19 @@ La interfaz se inspiró en el simulador de Bouyoucos (`sim_Boyoucus/simulador_de
 - Los valores de pH de las muestras son objetivos educativos, no medidas de sitios reales.
 - La API BFL no estuvo disponible en este entorno; se usaron alternativas SVG (documentadas en `assets/manifesto_imagenes.md`).
 - El pH no determina fertilidad ni diagnostica contaminación por sí solo. Siempre se requiere contexto adicional.
+
+---
+
+## Licencia
+
+Copyright (c) 2026 Mario Alberto Jurado Eraso.
+
+El código fuente original de este laboratorio virtual se distribuye bajo la licencia [MIT](LICENSE).
+
+Se permite su uso, modificación, distribución y adaptación con fines educativos, científicos y comerciales, conforme a los términos de dicha licencia.
+
+### Materiales de terceros
+
+La licencia MIT no se extiende a los documentos científicos, publicaciones, recursos gráficos ni demás materiales de terceros incluidos o referenciados en este repositorio.
+
+Estos materiales conservan sus respectivos derechos de autor y condiciones de uso.
